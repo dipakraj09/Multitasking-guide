@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="hi" data-theme="dark" data-lang="hi"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>बहु-कार्य — दीपक का मार्गदर्शक</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23e8622a'/%3E%3Cstop offset='100%25' stop-color='%23c99010'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cg fill='url(%23g1)' stroke='none'%3E%3Cellipse cx='20' cy='36' rx='16' ry='18'/%3E%3Cellipse cx='44' cy='36' rx='16' ry='18'/%3E%3C/g%3E%3Cg fill='none' stroke='%23fff1e6' stroke-width='2' stroke-linecap='round'%3E%3Cline x1='32' y1='19' x2='32' y2='54'/%3E%3Cpath d='M16 30 Q22 35 16 40'/%3E%3Cpath d='M14 43 Q20 47 16 51'/%3E%3Cpath d='M48 30 Q42 35 48 40'/%3E%3Cpath d='M50 43 Q44 47 48 51'/%3E%3Cpath d='M26 54 Q32 60 38 54'/%3E%3C/g%3E%3Cpolygon points='32,2 34.5,10 43,10 36.5,15 39,23 32,18.5 25,23 27.5,15 21,10 29.5,10' fill='%23c99010'/%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&amp;family=Noto+Sans+Devanagari:wght@400;600;700&amp;family=JetBrains+Mono:wght@400;600&amp;display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css"></head>
+<body>
+
+<div class="cursor" id="cur"></div>
+<div class="cursor-ring" id="curR"></div>
+<div id="pbar"></div>
+
+<div class="controls">
+  <button class="ctrl-btn" onclick="toggleLang()">
+    <span>🌐</span><span id="lbl">English</span>
+  </button>
+  <button class="ctrl-btn" onclick="toggleTheme()">
+    <span id="tico">☀️</span><span id="tlbl">Day</span>
+  </button>
+</div>
+
+<nav class="nav-dots">
+  <div class="nav-dot active" data-s="0"></div>
+  <div class="nav-dot" data-s="1"></div>
+  <div class="nav-dot" data-s="2"></div>
+  <div class="nav-dot" data-s="3"></div>
+  <div class="nav-dot" data-s="4"></div>
+  <div class="nav-dot" data-s="5"></div>
+</nav>
+
+<!-- HERO -->
+<section id="sec-0" class="hero">
+  <div class="hero-bg"></div>
+  <div style="position:relative;z-index:1">
+    <div class="hero-badge">
+      <span class="hi">दीपक का व्यक्तिगत मार्गदर्शक 🧠</span>
+      <span class="en">Dipak's Personal Guide 🧠</span>
+    </div>
+    <h1>
+      <span class="line1 hi">बहु-कार्य:</span>
+      <span class="line1 en">Multitasking:</span>
+      <span class="line2 hi">छल या लाभ?</span>
+      <span class="line2 en">Illusion or Benefit?</span>
+    </h1>
+    <p class="hero-sub hi">एक साथ कई काम करना स्मार्ट लगता है।<br>लेकिन विज्ञान कहता है — यह मस्तिष्क के साथ धोखा है।</p>
+    <p class="hero-sub en">Doing many tasks at once feels smart.<br>But science says — it is a deception against the brain.</p>
+    <div class="scroll-hint">
+      <div class="scroll-line"></div>
+      <span class="hi">नीचे स्क्रॉल करें</span>
+      <span class="en">SCROLL DOWN</span>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section id="sec-stats">
+  <div class="si" style="padding-top:2rem;padding-bottom:1.5rem;">
+    <div class="stats-row rv">
+      <div class="stat-item">
+        <div class="stat-num">40%</div>
+        <div class="stat-label hi">उत्पादकता में गिरावट</div>
+        <div class="stat-label en">Productivity drops</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">23 मिनट</div>
+        <div class="stat-label hi">ध्यान वापस आने में</div>
+        <div class="stat-label en">To regain full focus</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">10 IQ</div>
+        <div class="stat-label hi">अंक अस्थायी रूप से गिरते हैं</div>
+        <div class="stat-label en">Points drop temporarily</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">2x</div>
+        <div class="stat-label hi">गलतियाँ बढ़ जाती हैं</div>
+        <div class="stat-label en">Mistakes increase</div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="sep"></div>
+
+<!-- NUKSAN -->
+<section id="sec-1">
+  <div class="si">
+    <div class="rv">
+      <div class="slabel" style="color:var(--red)">
+        <span class="hi">// खंड ०१ — हानियाँ</span><span class="en">// Section 01 — Harms</span>
+      </div>
+      <h2 class="stitle">
+        <span class="hi">बहु-कार्य के <span style="color:var(--red)">बड़े नुकसान</span> 💀</span>
+        <span class="en">Big <span style="color:var(--red)">Harms</span> of Multitasking 💀</span>
+      </h2>
+    </div>
+    <div class="cgrid">
+
+      <div class="card red rv d1">
+        <div class="ci">🧠</div>
+        <div class="ct hi">मस्तिष्क पर अधिक भार</div>
+        <div class="ct en">Brain Overload</div>
+        <div class="cb hi"><p>मस्तिष्क एक समय में केवल एक जटिल कार्य कर सकता है।</p><p>बहु-कार्य में वह बार-बार स्विच करता है।</p><p>इससे "संज्ञानात्मक थकान" होती है — बिना कुछ पूरा किए।</p></div>
+        <div class="cb en"><p>Brain can do only one complex task at a time.</p><p>In multitasking it switches repeatedly.</p><p>This causes "cognitive fatigue" — without completing anything.</p></div>
+      </div>
+
+      <div class="card red rv d2">
+        <div class="ci">📉</div>
+        <div class="ct hi">गुणवत्ता खराब होती है</div>
+        <div class="ct en">Quality Suffers</div>
+        <div class="cb hi"><p>दो काम एक साथ — दोनों की गुणवत्ता औसत हो जाती है।</p><p>न यह पूरा हुआ, न वह।</p><p>Data Analyst बनना है तो आधे ध्यान से काम नहीं चलेगा।</p></div>
+        <div class="cb en"><p>Two tasks together — quality of both becomes average.</p><p>Neither gets completed properly.</p><p>To become a Data Analyst, half attention will not work.</p></div>
+      </div>
+
+      <div class="card red rv d3">
+        <div class="ci">⏰</div>
+        <div class="ct hi">समय की बर्बादी</div>
+        <div class="ct en">Time Waste</div>
+        <div class="cb hi"><p>हर बार काम बदलने में 15–20 सेकंड जाते हैं।</p><p>दिन भर में यह बहुत समय बन जाता है।</p><p>व्यस्त लगते हैं — वास्तव में कुछ पूरा नहीं होता।</p></div>
+        <div class="cb en"><p>Every task switch wastes 15–20 seconds.</p><p>This adds up to a lot of time across the day.</p><p>Feels busy — but actually nothing gets completed.</p></div>
+      </div>
+
+      <div class="card red rv d4">
+        <div class="ci">😰</div>
+        <div class="ct hi">तनाव और चिंता बढ़ती है</div>
+        <div class="ct en">Stress &amp; Anxiety Rise</div>
+        <div class="cb hi"><p>अनेक लंबित कार्यों का भार मस्तिष्क पर तनाव उत्पन्न करता है।</p><p>कॉर्टिसोल हार्मोन निकलता है।</p><p>परीक्षा का दबाव पहले से है — बहु-कार्य और नुकसानदेह है।</p></div>
+        <div class="cb en"><p>The weight of pending tasks creates stress on the brain.</p><p>Cortisol hormone gets released.</p><p>Exam pressure already exists — multitasking makes it worse.</p></div>
+      </div>
+
+      <div class="card red rv d5">
+        <div class="ci">💾</div>
+        <div class="ct hi">स्मृति कमजोर होती है</div>
+        <div class="ct en">Memory Weakens</div>
+        <div class="cb hi"><p>पढ़ा हुआ अल्पकालिक स्मृति में ही रह जाता है।</p><p>दीर्घकालिक स्मृति में स्थानांतरण नहीं होता।</p><p>पढ़ा सब — याद कुछ नहीं। परीक्षा में बड़ी समस्या!</p></div>
+        <div class="cb en"><p>What is read stays only in short-term memory.</p><p>It does not transfer to long-term memory.</p><p>Read everything — remembered nothing. Big exam problem!</p></div>
+      </div>
+
+      <div class="card red rv d6">
+        <div class="ci">🔗</div>
+        <div class="ct hi">गहरा कार्य असंभव</div>
+        <div class="ct en">Deep Work Impossible</div>
+        <div class="cb hi"><p>Power BI सीखना, pandas लिखना — यह "गहरा कार्य" है।</p><p>बहु-कार्य में गहरा कार्य कभी नहीं होता।</p><p>सतही ज्ञान से अच्छी नौकरी नहीं मिलती।</p></div>
+        <div class="cb en"><p>Learning Power BI, writing pandas — this is "deep work."</p><p>Deep work never happens in multitasking.</p><p>Surface level knowledge does not get a good job.</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div class="sep"></div>
+
+<!-- FAYDE -->
+<section id="sec-2">
+  <div class="si">
+    <div class="rv">
+      <div class="slabel" style="color:var(--accent2)">
+        <span class="hi">// खंड ०२ — सच्चाई</span><span class="en">// Section 02 — Truth</span>
+      </div>
+      <h2 class="stitle">
+        <span class="hi">क्या <span style="color:var(--accent2)">कोई फायदा</span> भी है? 🤔</span>
+        <span class="en">Are there <span style="color:var(--accent2)">Any Benefits</span>? 🤔</span>
+      </h2>
+    </div>
+    <div class="wbox rv">
+      <div class="wt hi">⚠️ ध्यान दें: ये फायदे केवल सीमित मामलों में हैं</div>
+      <div class="wt en">⚠️ Note: These benefits exist only in limited cases</div>
+      <p class="hi">वैज्ञानिकों के अनुसार केवल 2.5% लोग ही असली बहु-कार्यकर्ता हैं। शेष 97.5% लोग केवल तेज़ स्विचिंग करते हैं — जिससे नुकसान होता है, लाभ नहीं।</p>
+      <p class="en">According to scientists only 2.5% people are true multitaskers. The remaining 97.5% are only doing fast switching — causing loss, not gain.</p>
+    </div>
+    <div class="cgrid">
+      <div class="card amber rv d1">
+        <div class="ci">🎵</div>
+        <div class="ct hi">पृष्ठभूमि संगीत + कार्य</div>
+        <div class="ct en">Background Music + Work</div>
+        <div class="cb hi"><p>साधारण कार्यों के साथ संगीत ठीक है।</p><p>लेकिन पढ़ाई या कोडिंग के साथ हानिकारक है।</p><p>एक स्वचालित + एक सचेत कार्य = स्वीकार्य।</p></div>
+        <div class="cb en"><p>Music is okay with simple, low-effort tasks.</p><p>But with studying or coding it is harmful.</p><p>One automatic + one conscious task = acceptable.</p></div>
+      </div>
+      <div class="card amber rv d2">
+        <div class="ci">🚶</div>
+        <div class="ct hi">चलते हुए ऑडियो सुनना</div>
+        <div class="ct en">Walk + Audio Learning</div>
+        <div class="cb hi"><p>शारीरिक + मानसिक संयोजन कार्य कर सकता है।</p><p>चलते हुए व्याख्यान सुनना — शरीर स्वतः चल रहा है।</p><p>यह एक स्वीकार्य बहु-कार्य है।</p></div>
+        <div class="cb en"><p>Physical + mental combination can work.</p><p>Listening to lectures while walking — body is on autopilot.</p><p>This is an acceptable form of multitasking.</p></div>
+      </div>
+      <div class="card amber rv d3">
+        <div class="ci">🔄</div>
+        <div class="ct hi">नियंत्रित कार्य-स्विचिंग</div>
+        <div class="ct en">Controlled Task Switching</div>
+        <div class="cb hi"><p>पोमोडोरो में सचेत रूप से काम बदलना — बहु-कार्य नहीं है।</p><p>25 मिनट X, फिर 25 मिनट Y — यह "बैच्ड स्विचिंग" है।</p><p>न ऊब आती है, न ध्यान भटकता है।</p></div>
+        <div class="cb en"><p>Consciously switching in Pomodoro is not multitasking.</p><p>25 min X, then 25 min Y — this is "batched switching."</p><p>No boredom, no loss of focus.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="sep"></div>
+
+<!-- TRICKS -->
+<section id="sec-3">
+  <div class="si">
+    <div class="rv">
+      <div class="slabel" style="color:var(--green)">
+        <span class="hi">// खंड ०३ — समाधान</span><span class="en">// Section 03 — Solutions</span>
+      </div>
+      <h2 class="stitle">
+        <span class="hi">बचने के <span style="color:var(--green)">९ शक्तिशाली उपाय</span> 🚀</span>
+        <span class="en"><span style="color:var(--green)">9 Powerful Tricks</span> to Stay Focused 🚀</span>
+      </h2>
+    </div>
+    <div class="tl">
+
+      <div class="tl-item rv">
+        <div class="tl-dot">01</div>
+        <span class="ttag tf">Focus</span>
+        <div class="tl-title hi">🍅 पोमोडोरो तकनीक अपनाएं</div>
+        <div class="tl-title en">🍅 Use Pomodoro Technique</div>
+        <div class="tl-body hi"><p>25 मिनट एक काम — कोई व्यवधान नहीं। फिर 5 मिनट विश्राम।</p><p>टाइमर शुरू होते ही फोन उल्टा, अनावश्यक टैब बंद।</p><p>केवल एक फ़ाइल या खिड़की खुली रखें।</p></div>
+        <div class="tl-body en"><p>25 minutes one task — no interruption. Then 5 minutes rest.</p><p>As timer starts — phone face down, unnecessary tabs closed.</p><p>Keep only one file or window open.</p></div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="tl-dot">02</div>
+        <span class="ttag th">Habit</span>
+        <div class="tl-title hi">📋 "एक टैब नियम" पालन करें</div>
+        <div class="tl-title en">📋 Follow the "One Tab Rule"</div>
+        <div class="tl-body hi"><p>ब्राउज़र में 10 टैब = मानसिक अव्यवस्था।</p><p>हर सत्र में केवल प्रासंगिक टैब रखें।</p><p>Power BI सीखते समय YouTube और WhatsApp बंद।</p></div>
+        <div class="tl-body en"><p>10 tabs in browser = mental clutter.</p><p>Keep only relevant tabs in each session.</p><p>While learning Power BI — YouTube and WhatsApp closed.</p></div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="tl-dot">03</div>
+        <span class="ttag tb">Brain</span>
+        <div class="tl-title hi">🗒️ प्रातः मस्तिष्क-निष्कासन करें</div>
+        <div class="tl-title en">🗒️ Morning Brain Dump</div>
+        <div class="tl-body hi"><p>उठकर 5 मिनट में सभी लंबित विचार कागज़ पर लिखें।</p><p>इससे मस्तिष्क के "अधूरे चक्र" बंद हो जाते हैं।</p><p>पढ़ाई में ध्यान लगता है — याद रखने का बोझ हट जाता है।</p></div>
+        <div class="tl-body en"><p>In 5 minutes after waking, write all pending thoughts on paper.</p><p>This closes the brain's "unfinished loops."</p><p>Studying becomes focused — the burden of remembering lifts.</p></div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="tl-dot">04</div>
+        <span class="ttag tf">Focus</span>
+        <div class="tl-title hi">🏷️ समय-विभाजन करें</div>
+        <div class="tl-title en">🏷️ Do Time Blocking</div>
+        <div class="tl-body hi"><p>दिन को निश्चित खंडों में बाँटें:</p>
+        <code class="cblock">७–८ AM → Power BI / Excel
+४–५ PM → Python / Pandas
+८–९ PM → सांख्यिकी अध्याय
+९–९:३० PM → पुनरावलोकन</code>
+        <p>एक खंड में केवल एक विषय — कोई आपस में बदलाव नहीं।</p></div>
+        <div class="tl-body en"><p>Divide the day into fixed blocks:</p>
+        <code class="cblock">7–8 AM  → Power BI / Excel
+4–5 PM  → Python / Pandas
+8–9 PM  → Statistics Chapter
+9–9:30 PM → Review</code>
+        <p>Only one subject per block — no switching in between.</p></div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="tl-dot">05</div>
+        <span class="ttag tt">Tech</span>
+        <div class="tl-title hi">📵 फ़ोन को नियंत्रित करें</div>
+        <div class="tl-title en">📵 Control Your Phone</div>
+        <div class="tl-body hi"><p>पढ़ाई के समय फोन दूसरे कमरे में या हवाई जहाज़ मोड में रखें।</p><p>शोध कहता है — फोन केवल मेज पर होने से संज्ञानात्मक क्षमता 20% घटती है।</p><p>स्क्रीन बंद हो — तब भी!</p></div>
+        <div class="tl-body en"><p>During study keep phone in another room or airplane mode.</p><p>Research says — phone on the table reduces cognitive capacity by 20%.</p><p>Even if the screen is off — still true!</p></div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="tl-dot">06</div>
+        <span class="ttag tb">Brain</span>
+        <div class="tl-title hi">🎯 सबसे महत्वपूर्ण काम पहले</div>
+        <div class="tl-title en">🎯 Most Important Task First</div>
+        <div class="tl-body hi"><p>सुबह के 2 घंटे — मस्तिष्क सबसे ताज़ा और शक्तिशाली होता है।</p><p>उस समय सबसे कठिन या महत्वपूर्ण काम करें।</p><p>इसे "मेंढक खाना" कहते हैं — पहले कठिन, फिर आसान।</p></div>
+        <div class="tl-body en"><p>First 2 hours of morning — brain is freshest and most powerful.</p><p>Do the hardest or most important task at that time.</p><p>Called "Eat the Frog" — difficult first, easy later.</p></div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="tl-dot">07</div>
+        <span class="ttag th">Habit</span>
+        <div class="tl-title hi">🔕 सूचनाएँ बंद — सामूहिक जाँच</div>
+        <div class="tl-title en">🔕 Notifications Off — Batch Check</div>
+        <div class="tl-body hi"><p>हर सूचना पर तुरंत प्रतिक्रिया मत करें।</p><p>जाँचने का समय निश्चित करें — जैसे दोपहर 12 और शाम 6 बजे।</p><p>दिन में केवल 2 बार व्यवधान — बार-बार नहीं।</p></div>
+        <div class="tl-body en"><p>Do not react to every notification immediately.</p><p>Fix a checking time — like 12 PM and 6 PM.</p><p>Only 2 interruptions in the day — not repeatedly.</p></div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="tl-dot">08</div>
+        <span class="ttag tt">Tech</span>
+        <div class="tl-title hi">🖥️ अध्ययन वातावरण बनाएं</div>
+        <div class="tl-title en">🖥️ Design Study Environment</div>
+        <div class="tl-body hi"><p>जहाँ पढ़ें — वहाँ केवल पढ़ाई का सामान हो।</p><p>बिस्तर पर पढ़ाई करने से मस्तिष्क भ्रमित होता है।</p><p>एक समर्पित "अध्ययन कोना" बनाएं — वहाँ फोन चार्ज मत करें।</p></div>
+        <div class="tl-body en"><p>Where you study — only study materials should be there.</p><p>Studying on bed confuses the brain.</p><p>Create a dedicated "study corner" — do not charge phone there.</p></div>
+      </div>
+
+      <div class="tl-item rv">
+        <div class="tl-dot">09</div>
+        <span class="ttag tb">Brain</span>
+        <div class="tl-title hi">😴 नींद से समझौता मत करें</div>
+        <div class="tl-title en">😴 Never Compromise on Sleep</div>
+        <div class="tl-body hi"><p>रात को देर तक कई काम = सब कुछ खराब।</p><p>नींद से वंचित मस्तिष्क स्वयं बहु-कार्य करता है — ध्यान नहीं लगा पाता।</p><p>7–8 घंटे की नींद = बेहतर ध्यान + बेहतर Data Analyst।</p></div>
+        <div class="tl-body en"><p>Late night multiple tasks = everything suffers.</p><p>Sleep-deprived brain automatically multitasks — cannot focus.</p><p>7–8 hours of sleep = better focus + better Data Analyst.</p></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<div class="sep"></div>
+
+<!-- TABLE -->
+<section id="sec-4">
+  <div class="si">
+    <div class="rv">
+      <div class="slabel" style="color:var(--blue)">
+        <span class="hi">// खंड ०४ — त्वरित संदर्भ</span><span class="en">// Section 04 — Quick Reference</span>
+      </div>
+      <h2 class="stitle">
+        <span class="hi">करें बनाम मत करें — <span style="color:var(--blue)">एक नज़र में</span> 📊</span>
+        <span class="en">Do vs Don't — <span style="color:var(--blue)">At a Glance</span> 📊</span>
+      </h2>
+    </div>
+    <div class="twrap rv">
+      <table>
+        <thead>
+          <tr>
+            <th><span class="hi">स्थिति</span><span class="en">Situation</span></th>
+            <th style="color:var(--green)">✓ <span class="hi">करें</span><span class="en">Do</span></th>
+            <th style="color:var(--red)">✗ <span class="hi">मत करें</span><span class="en">Don't</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><span class="hi">पढ़ाई के समय</span><span class="en">While studying</span></td>
+            <td class="dok">✓ <span class="hi">एक अध्याय, एक टैब, फोन बंद</span><span class="en">One chapter, one tab, phone off</span></td>
+            <td class="dno">✗ <span class="hi">YouTube + नोट्स + WhatsApp एक साथ</span><span class="en">YouTube + Notes + WhatsApp together</span></td>
+          </tr>
+          <tr>
+            <td><span class="hi">Power BI सीखते समय</span><span class="en">Learning Power BI</span></td>
+            <td class="dok">✓ <span class="hi">केवल अभ्यास फ़ाइल + दस्तावेज़</span><span class="en">Only practice file + docs</span></td>
+            <td class="dno">✗ <span class="hi">ट्यूटोरियल + अन्य काम साथ में</span><span class="en">Tutorial + other task together</span></td>
+          </tr>
+          <tr>
+            <td><span class="hi">कोडिंग के समय</span><span class="en">While coding</span></td>
+            <td class="dok">✓ <span class="hi">गहरा ध्यान — एक समस्या हल करें</span><span class="en">Deep focus — solve one problem</span></td>
+            <td class="dno">✗ <span class="hi">बीच में Instagram स्क्रॉल करना</span><span class="en">Scrolling Instagram in between</span></td>
+          </tr>
+          <tr>
+            <td><span class="hi">विराम काल में</span><span class="en">During break</span></td>
+            <td class="dok">✓ <span class="hi">टहलें, पानी पीएं, विश्राम करें</span><span class="en">Walk, drink water, rest</span></td>
+            <td class="dno">✗ <span class="hi">और पढ़ाई या काम शुरू करना</span><span class="en">Start more study or work</span></td>
+          </tr>
+          <tr>
+            <td><span class="hi">सुबह उठकर</span><span class="en">After waking up</span></td>
+            <td class="dok">✓ <span class="hi">मस्तिष्क-निष्कासन + दिन की योजना</span><span class="en">Brain dump + plan the day</span></td>
+            <td class="dno">✗ <span class="hi">सीधे फोन जाँचना</span><span class="en">Checking phone directly</span></td>
+          </tr>
+          <tr>
+            <td><span class="hi">रात को</span><span class="en">At night</span></td>
+            <td class="dok">✓ <span class="hi">पुनरावलोकन करें, समय पर सोएं</span><span class="en">Review, sleep on time</span></td>
+            <td class="dno">✗ <span class="hi">रात में 3 विषय एक साथ ठूँसना</span><span class="en">Cramming 3 subjects at night</span></td>
+          </tr>
+          <tr>
+            <td><span class="hi">परीक्षा की तैयारी</span><span class="en">Exam preparation</span></td>
+            <td class="dok">✓ <span class="hi">विषय-वार समय खंड बनाएं</span><span class="en">Make subject-wise time blocks</span></td>
+            <td class="dno">✗ <span class="hi">एक दिन में सब कुछ कवर करना</span><span class="en">Covering everything in one day</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<div class="sep"></div>
+
+<!-- FINAL -->
+<section id="sec-5" class="cta">
+  <div class="rvs" style="position:relative;z-index:1">
+    <p class="csub" style="margin-bottom:1rem">
+      <span class="hi">// याद रखना, दीपक</span><span class="en">// Remember, Dipak</span>
+    </p>
+    <div class="cq">
+      <span class="hi">"<span>एक काम, पूरी शक्ति।</span><br>यही है असली<br>डेटा विश्लेषक की आदत।"</span>
+      <span class="en">"<span>One task, full power.</span><br>This is the true habit<br>of a Data Analyst."</span>
+    </div>
+    <p style="color:var(--muted);font-size:0.85rem;max-width:460px;margin:1rem auto;line-height:1.8;position:relative;z-index:1">
+      <span class="hi">बहु-कार्य एक भ्रम है।<br>जो सफल होते हैं — वे एक काम को उत्तम बनाते हैं, फिर आगे बढ़ते हैं।</span>
+      <span class="en">Multitasking is an illusion.<br>Those who succeed — they perfect one task, then move forward.</span>
+    </p>
+    <div class="dbadge">
+      <div class="ddot"></div>
+      <span class="hi">दीपक के लिए — Bihar Board PCS → Data Analyst 🚀</span>
+      <span class="en">Made for Dipak — Bihar Board PCS → Data Analyst 🚀</span>
+    </div>
+  </div>
+</section>
+
+
+
+
+<script src="script.js" defer=""></script></body></html>
